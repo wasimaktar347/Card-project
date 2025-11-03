@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      height: 100vh; /* full screen height */
+      display: flex; /* horizontally align */
+      justify-content: center; /* horizontal center */
+      align-items: center; /* vertical center */
+      margin: 0; /* remove default body margin */
+      background-color: antiquewhite;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .card {
+      /* border: 2px solid black; */
+      height: fit-content;
+      width: 300px;
+      background-color: #fff;
+      border-radius: 10px;
+      position: relative;
+    }
+    .card img {
+      display: block; /* makes the image a block element */
+      margin: 8px auto; /* centers it horizontally */
+      height: 200px;
+      border-radius: 10px;
+    }
+
+    nav ul {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 10px;
+    }
+    nav ul li {
+      list-style: none;
+    }
+    nav ul li a {
+      display: inline-block; /* <-- enable transform */
+      background-color: blue;
+      padding: 6px 10px;
+      margin: 5px;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: small;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+      transition: all 0.3s ease;
+    }
+    nav ul li a:hover {
+      background-color: darkblue;
+      box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+      transform: scale(1.1); /*  slightly increases size */
+    }
+    i {
+      margin: 0 5px;
+    }
+    h2 {
+      padding: 5px;
+      margin-top: 2px;
+    }
+    p {
+      margin: 3px;
+      color: #757272;
+    }
+    button {
+      border: none;
+      border-radius: 15px;
+      margin: 15px auto; /*  centers horizontally */
+      display: block; /*  ensures margin:auto works */
+    }
+    button span a {
+      display: inline-block;
+      color: rgb(0, 0, 255);
+      font-weight: 600;
+      background-color: aqua;
+      padding: 10px;
+      text-decoration: none;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+      border-radius: 15px;
+      transition: all 0.3s ease;
+    }
+    button span a:hover {
+      color: #fff;
+      background-color: #333;
+      box-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4);
+      transform: scale(1.1);
+    }
+  </style>
+  <body>
+    <div class="card">
+      <img src="me347.jpg" alt="" />
+      <nav>
+        <ul>
+          <li>
+            <a href="https://www.facebook.com/aktarali.khan.16503"
+              ><i class="fa fa-facebook-f"></i>Facebook</a
+            >
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/md-wasim-aktar-59a2642aa/"
+              ><i class="fa fa-linkedin" aria-hidden="true"></i>Linkedin</a
+            >
+          </li>
+        </ul>
+      </nav>
+      <h2>Md. Wasim Aktar</h2>
+      <p>
+       I am a fast learner, building modern web applications with focus on reliability. I enjoy experimenting with interactive UI and animations.
+      </p>
+      <button>
+        <span><a href="https://github.com/wasimaktar347">View Project</a></span>
+      </button>
+    </div>
+  </body>
+</html>
